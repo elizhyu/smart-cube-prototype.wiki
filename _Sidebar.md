@@ -7,3 +7,4 @@
 * Software
   * [Mbed](https://github.com/elizhyu/smart-cube-prototype/wiki/Mbed)
   * [ESPHome](https://github.com/elizhyu/smart-cube-prototype/wiki/ESPHome)
+* [Demonstration](https://github.com/elizhyu/smart-cube-prototype/wiki/Demonstration)
