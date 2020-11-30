@@ -1,3 +1,9 @@
+The parts are 3D printed with a FDM printer using white PLA. With layer height of 0.2mm, the average print time for each panel is around 2.5 hours.
+
+
+***
+
+
 ### Front Panel
 | Front side | Back side |
 | ---------- | --------- |
