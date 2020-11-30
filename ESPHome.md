@@ -1,3 +1,8 @@
+The codes can be downloaded:
+* [YAML code](https://raw.githubusercontent.com/elizhyu/smart-cube-prototype/main/Software/ESP%20Home/Smart_Cube_Prototype.yaml)
+* [Compiled binary](https://github.com/elizhyu/smart-cube-prototype/raw/main/Software/ESP%20Home/smart_cube_prototype.bin)
+* [Custom UART Readline Text Sensor](https://raw.githubusercontent.com/elizhyu/smart-cube-prototype/main/Software/ESP%20Home/uart_read_line_sensor.h)
+
 ## Main YAML code file
 ### Core Component
 
@@ -275,7 +280,7 @@ A template binary sensor is created to relay the vibration detection information
 
 The custom component is referenced from the official ESPHome [document](https://esphome.io/components/text_sensor/uart.html).
 
-```YAML
+```C
 #include "esphome.h"
 
 class UartReadLineSensor : public Component, public UARTDevice, public TextSensor {
