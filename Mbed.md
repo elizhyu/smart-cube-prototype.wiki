@@ -1,3 +1,5 @@
+The code can be downloaded in [zip file(2020.11.28)](https://github.com/elizhyu/smart-cube-prototype/raw/main/WIKI%20Resources/Mbed(11.28.2020).zip).
+
 # Header Codes
 ## Libraries and Definitions
 
