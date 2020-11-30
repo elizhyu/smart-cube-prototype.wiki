@@ -81,6 +81,47 @@ int orientation;
 // notification flag
 bool new_notification;
 ```
+# Bootup Initiation Operations (main function before while loop)
+
+This part of the code initialize essential IO devices, including:
+* initialize the UART interface
+* startup and clear LCD screen
+* reset all lights
+* startup and calibrate IMU
+
+Also, global variables are given initial values in this section, while RTOS threads are declared and started.
+
+```C
+    uLCD.cls();
+    // set up UART interface BAUD rate to ESP32 board
+    ESP.baud(9600);
+    // debug only
+    LED_R = 0;
+    LED_G = 0;
+    LED_B = 0;
+    // LSM9DS1 pose sensor startup and calibration
+    IMU.begin();
+    Thread::wait(1000);
+    IMU.calibrate(1);
+    
+    // preset values for global variables
+    // pose and vibration status indicator variables
+    orientation = 2;
+    shake = false;
+    // new notification flag
+    new_notification = false;
+    
+    // RTOS multi-thread initialization
+    //Thread thread1(time_update);  // obselete, dubug only
+    Thread thread2(pose_update);    // pose and vibration detection
+    Thread thread3(io_function);    // IO interaction
+    
+    char read_char;
+    char msg_head[3];
+    msg_head[2] = '\0';
+    char msg[10];
+    int index = 0;
+```
 
 # RTOS Threads
 ## Pose & Vibration Processing Thread
@@ -196,9 +237,6 @@ void pose_update(void const *argument)
             else    orientation_count = 0;
         }
         
-        // debug only
-        //myled2 = 0;
-        
         // Thread execution frequency
         Thread::wait(1000);
     }
@@ -278,7 +316,7 @@ void io_function(void const *argument)
 
 ## UART Thread
 
-The main function while loop is one of the two components of the thread, performing as the receiver of UART. UART data are read in byte by byte, being decoded and stored into two separate char arrays/buffers of command and payload for further operations.
+The main function while loop is one of the two components of the thread, performing as the receiver of UART. UART data are read in byte by byte, being decoded and stored into two separate char arrays/buffers of command and payload for further operations. This thread is executed at around 2 times per second.
 
 ```C
 while(1)
@@ -340,8 +378,6 @@ void execute(char *head, char *load)
     // and update LCD screen time display
     if(strcmp(head, "ti") == 0)
     {
-        // debug only
-        //ESP.printf("\r*TI GOT#\r");
         // store previous minute value
         prev_min = min;
         // transcode minute value from (char) to (int)
@@ -410,7 +446,7 @@ void execute(char *head, char *load)
                 break;
         }
     }
-    // 
+    // new notification received
     else if(strcmp(head, "no") == 0)
     {
         // raise new notification flag
@@ -441,6 +477,7 @@ void execute(char *head, char *load)
                 break;
         }
     }
+    // device status pulled
     else if(strcmp(head, "de") == 0)
     {
         ESP.printf("\r*DE GOT#\r");
