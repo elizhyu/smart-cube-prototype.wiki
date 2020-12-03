@@ -1,5 +1,5 @@
 * [HOME](https://github.com/elizhyu/smart-cube-prototype/wiki)
-* [FlowChart](https://github.com/elizhyu/smart-cube-prototype/wiki/Flowchart)
+* [Block Diagram](https://github.com/elizhyu/smart-cube-prototype/wiki/Block-Diagram)
 * Hardware
   * [BOM](https://github.com/elizhyu/smart-cube-prototype/wiki/BOM)
   * [Wiring](https://github.com/elizhyu/smart-cube-prototype/wiki/Wiring)
