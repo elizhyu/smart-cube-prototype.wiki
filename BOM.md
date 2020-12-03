@@ -1,3 +1,5 @@
+> For release V0.2 or earlier
+
 | Name | Quantity |
 |:---:|:---:|
 | 10R Resistor | 2 |
