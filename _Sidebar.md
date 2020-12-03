@@ -1,6 +1,7 @@
 * [HOME](https://github.com/elizhyu/smart-cube-prototype/wiki)
 * [FlowChart](https://github.com/elizhyu/smart-cube-prototype/wiki/Flowchart)
 * Hardware
+  * [BOM](https://github.com/elizhyu/smart-cube-prototype/wiki/BOM)
   * [Wiring](https://github.com/elizhyu/smart-cube-prototype/wiki/Wiring)
   * [Design](https://github.com/elizhyu/smart-cube-prototype/wiki/Design)
   * [Fabrication](https://github.com/elizhyu/smart-cube-prototype/wiki/Fabrication)
@@ -9,3 +10,4 @@
   * [ESPHome](https://github.com/elizhyu/smart-cube-prototype/wiki/ESPHome)
 * [Demonstration](https://github.com/elizhyu/smart-cube-prototype/wiki/Demonstration)
 * [Roadmap](https://github.com/elizhyu/smart-cube-prototype/wiki/Roadmap)
+* [How to Use](https://github.com/elizhyu/smart-cube-prototype/wiki/How-to-Use)
