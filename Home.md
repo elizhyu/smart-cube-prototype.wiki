@@ -12,7 +12,7 @@ This project was originated as the course project of "Georgia Tech ECE 4180 Embe
 
 # Project Brief
 
-The goal of the project is to make a cube-shaped smart home ioT device with various functionalities, with six panels of the cube each performing different functions/purposes.
+The goal of the project is to make a cube-shaped smart home IoT device with various functionalities, with six panels of the cube each performing different functions/purposes.
 
 ### The functions achieved SO FAR are:
 * **FRONT** Panel: color uLCD display for a digital clock with tiem pulled from SNTP service.
