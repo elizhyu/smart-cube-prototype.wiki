@@ -8,4 +8,6 @@
 
 ### Presentation
 
-> Watch the video at [Youtube](https://www.youtube.com/).
+[![](https://img.youtube.com/vi/qHmm9IklEmg/0.jpg)](https://youtu.be/qHmm9IklEmg)
+
+> Watch the presentation video by clicking the image above or [Youtube link](https://youtu.be/qHmm9IklEmg).
